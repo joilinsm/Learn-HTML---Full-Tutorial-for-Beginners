@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>FORM</title>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="9formsandinput.css" type="text/css" />
+  </head>
+  <body>
+    <a href="#contact">Contact ME</a>
+    <article id="Contact">
+      <h2>Contact</h2>
+      <p>I Would lIKE TO HEAR FROM YOU</p>
+      <form action="http://httpbin.org/get" method="get">
+        <fieldset>
+          <legend>Personal Info</legend>
+          <p>
+            <label for="firstName">First Name: &nbsp;</label>
+            <input
+              type="text"
+              name="firstName"
+              id="firstName"
+              placeholder="Your First Name"
+              autocomplete="off"
+              required
+              autofocus
+            />
+          </p>
+
+          <p>
+            <label for="lastName"> Last Name: &nbsp;</label>
+            <input
+              type="text"
+              name="lastName"
+              id="lastName"
+              placeholder="Your Last Name"
+              autocomplete="off"
+              required
+              autofocus
+            />
+          </p>
+
+          <p>
+            <label for="Password"> Password: &nbsp;</label>
+            <input
+              type="password"
+              name="Password"
+              id="Password"
+              placeholder="Your Secret"
+              autocomplete="off"
+              required
+              autofocus
+            />
+          </p>
+          <p>
+            <label for="Mobile"> Mobile Number: &nbsp;</label>
+            <input
+              type="tel"
+              name="Mobile"
+              id="Mobile"
+              placeholder="1234567890"
+              autocomplete="off"
+              pattern="[0-9]{5}[0-9]{5}"
+              required
+              autofocus
+            />
+          </p>
+          
+          <p>
+            <label for="Gender">Gender: &nbsp;</label>
+
+            <select name="Gender" id="Gender">
+              <optgroup label="Gender">
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+              </optgroup>
+              <option value="Prefernottosay">Prefer not to say</option>
+            </select>
+          </p>
+          </fieldset>
+          <p>
+            <label for="Year">Favorite Year: &nbsp;</label>
+            <input
+              type="number"
+              name="Year"
+              id="Year"
+              min="2004"
+              max="2024"
+              step="1"
+              value="2024"
+            />
+          </p>
+          <p>
+            <label for="coffee">Favorite Coffee: &nbsp;</label>
+            <select name="coffee" id="coffee">
+              <optgroup label="Coffee">
+                <option value="regular-coffee" selected>Regular Coffee</option>
+                <option value="iced-coffee">Iced Coffee</option>
+              </optgroup>
+              <optgroup label="Espresso Drinks">
+                <option value="latte">Latte</option>
+                <option value="cappuccino">Cappuccino</option>
+                <option value="cortado">Cortado</option>
+              </optgroup>
+              <option value="other">other</option>
+            </select>
+          </p>
+          <!-- <p>
+          <label for="coffee">Favorite Coffee: &nbsp;</label>
+          <input type="text" name="coffee" id="coffee" list="coffee-list" />
+          <datalist id="coffee-list">
+            <option value="coffee"></option>
+            <option value="lattee"></option>
+            <option value="espresso"></option>
+            <option value="cortado"></option>
+            <option value="americano"></option>
+            <option value="other"></option>
+          </datalist>
+        </p> -->
+        
+        <br>
+        <fieldset>
+            <legend>What is your Favorite food???</legend>
+            <p>
+                <p>
+                <input type="radio" name="food" id="Western Cuisine" value="Western Cuisine">
+                <label for="foods">Western Cuisine</label>
+                </p>
+                <input type="radio" name="food" id="American Cuisine" value="American Cuisine">
+                <label for="foods">American Cuisine</label>
+                <input type="radio" name="food" id="South Indian Cuisine" value="South Indian Cuisine">
+                <label for="foods">South Indian Cuisine</label>
+                <input type="radio" name="food" id="North Indian Cuisine" value="North Indian Cuisine">
+                <label for="foods">North Indian Cuisine</label>
+                <input type="radio" name="food" id="Chinese Cuisine" value="Chinese uisine">
+                <label for="foods">Chinese Cuisine</label>
+                <input type="radio" name="food" id="Italian Cuisine" value="Italian Cuisine">
+                <label for="foods">Italian Cuisine</label>
+                <input type="radio" name="food" id="Other" value="Other">
+                <label for="foods">Other</label>
+            </p>
+        </fieldset>
+        <fieldset>
+            <legend>Do you have any pets??</legend>
+            <p>
+                <input type="checkbox" name="pets" id="dog" value="dog">
+                <label for="dog">Dog</label>
+                <input type="checkbox" name="pets" id="cat" value="cat">
+                <label for="cat">Cat</label>
+                <input type="checkbox" name="pets" id="fish" value="fish">
+                <label for="fish">Fish</label>
+                <input type="checkbox" name="pets" id="other" value="other">
+                <label for="other">Other</label>
+
+            </p>
+        </fieldset>
+        <fieldset>
+            
+                <legend>Message ME :)</legend>
+            
+                    <label for="message">Type your message here!:</label><br>
+                    <p>
+                <input type="textarea" name="message" id="message" cols="3000" rows="100" placeholder="Your Message Here..." autocomplete="off"></input >
+            </p>
+        </fieldset>
+        <button type="reset">Reset</button>
+        <button type="submit">Submit</button>
+        <button type="submit" formaction="https://httpbin.org/post" formmethod="post">Post</button>
+      </form>
+    </article>
+  </body>
+</html>
